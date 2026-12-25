@@ -19,7 +19,7 @@ print("Categories inserted: " + Object.keys(categoryIds).length);
 // 2. CUSTOMERS, and email must be unique
 // =======================================
 const customerResult = db.customers.insertMany([
-    { name: "Mohammed Yasser",   email: "mohammed.yasser@example.com",   phone: "0100-111-2222", address: "12 Tahrir St, Cairo" },
+    { name: "Mohammed Yasser",email: "mohammed.yasser@example.com",phone: "0100-111-2222", address: "12 Tahrir St, Cairo" },
     { name: "Mona Ali",       email: "mona.ali@example.com",       phone: "0101-222-3333", address: "5 Giza Rd, Giza" },
     { name: "Omar Said",      email: "omar.said@example.com",      phone: "0102-333-4444", address: "20 Nile St, Cairo" },
     { name: "Laila Mostafa",  email: "laila.mostafa@example.com",  phone: "0103-444-5555", address: "8 Mohandeseen, Giza" },
