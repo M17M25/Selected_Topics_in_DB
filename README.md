@@ -1,16 +1,10 @@
-# Faculty of Computing and Artificial Intelligence
-
-Cairo University
-
-SIS418: Selected Topics in Database
-
-# MongoDB Project – Option 1: Online Store and Order Analytics
+#Online Store and Order Analytics
 
 ## Project Objective
 
 This project implements an online store database with MongoDB. It demonstrates document modeling, embedded and referenced relationships, CRUD operations, MongoDB query operators, aggregation pipelines, and indexes.
 
-## Submission Structure
+##  Structure
 
 The project folder should use the submission format below:
 
